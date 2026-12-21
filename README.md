@@ -3,7 +3,7 @@
 What the Week 3 architecture actually costs, what can be cut from that bill, and how the same shop
 would be priced on Azure.
 
-**Year 4 submission of the cloud computing internship.** Architecture: [ShopEase-AWS-Cloud-Architecture](https://github.com/jasminecilviya/ShopEase-AWS-Cloud-Architecture).
+**Week 4 submission of the cloud computing internship.** Architecture: [ShopEase-AWS-Cloud-Architecture](https://github.com/jasminecilviya/ShopEase-AWS-Cloud-Architecture).
 
 | Estimate | Region | Monthly | 12 months |
 |---|---|---|---|
